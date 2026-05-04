@@ -1,0 +1,27 @@
+GET http://10.255.80.71:5000/user/predict_timing?user_id=8mbUgcyHFlOq9GR30LmM47S4BCo1&scheduled_time=03:40 PM
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-10-18T021659.200.json
+
+###
+
+GET http://10.255.80.71:5000/user/logs_status?user_id=8mbUgcyHFlOq9GR30LmM47S4BCo1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-10-18T021522.200.json
+
+###
+
+GET https://examples.http-client.intellij.net/get?generated-in=IntelliJ IDEA
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-10-18T021312.200.json
+
+###
+

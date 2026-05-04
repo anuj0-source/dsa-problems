@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/DSA/2D Arrays/2D Arrays.iml" filepath="$PROJECT_DIR$/DSA/2D Arrays/2D Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Arrays/Arrays.iml" filepath="$PROJECT_DIR$/DSA/Arrays/Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/BackTracking/BackTracking.iml" filepath="$PROJECT_DIR$/DSA/BackTracking/BackTracking.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Binary Search/Binary Search.iml" filepath="$PROJECT_DIR$/DSA/Binary Search/Binary Search.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Bucket Sort/Bucket Sort.iml" filepath="$PROJECT_DIR$/DSA/Bucket Sort/Bucket Sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Cyclic Sort/Cyclic Sort.iml" filepath="$PROJECT_DIR$/DSA/Cyclic Sort/Cyclic Sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/DP/DP.iml" filepath="$PROJECT_DIR$/DSA/DP/DP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Generic Classes/Generic Classes.iml" filepath="$PROJECT_DIR$/Generic Classes/Generic Classes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/HEAPS/HEAPS.iml" filepath="$PROJECT_DIR$/DSA/HEAPS/HEAPS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/HashSet/HashSet.iml" filepath="$PROJECT_DIR$/DSA/HashSet/HashSet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Interface/Interface.iml" filepath="$PROJECT_DIR$/Interface/Interface.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Leetcode/Leetcode.iml" filepath="$PROJECT_DIR$/DSA/Leetcode/Leetcode.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Linked List/Linked List.iml" filepath="$PROJECT_DIR$/DSA/Linked List/Linked List.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Merge Sort/Merge Sort.iml" filepath="$PROJECT_DIR$/DSA/Merge Sort/Merge Sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/OOPS/OOPS.iml" filepath="$PROJECT_DIR$/DSA/OOPS/OOPS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Patterns/Patterns.iml" filepath="$PROJECT_DIR$/DSA/Patterns/Patterns.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Queues/Queues.iml" filepath="$PROJECT_DIR$/DSA/Queues/Queues.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Quick Sort/Quick Sort.iml" filepath="$PROJECT_DIR$/DSA/Quick Sort/Quick Sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Recursion/Recursion.iml" filepath="$PROJECT_DIR$/DSA/Recursion/Recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Stack/Stack.iml" filepath="$PROJECT_DIR$/DSA/Stack/Stack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/String Builder/String Builder.iml" filepath="$PROJECT_DIR$/DSA/String Builder/String Builder.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Strings/Strings.iml" filepath="$PROJECT_DIR$/DSA/Strings/Strings.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/Trees/Trees.iml" filepath="$PROJECT_DIR$/DSA/Trees/Trees.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA/codeVita/codeVita.iml" filepath="$PROJECT_DIR$/DSA/codeVita/codeVita.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/java revision.iml" filepath="$PROJECT_DIR$/.idea/java revision.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pattern/pattern.iml" filepath="$PROJECT_DIR$/pattern/pattern.iml" />
+    </modules>
+  </component>
+</project>
